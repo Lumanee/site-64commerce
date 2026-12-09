@@ -1,0 +1,4 @@
+# Données réelles VisualQie : ne jamais publier dans le dépôt
+export-visualqie/
+*.csv
+!outils/exemples/*.csv
