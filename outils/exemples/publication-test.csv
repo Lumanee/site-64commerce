@@ -1,0 +1,14 @@
+﻿reference;publier;titre;descriptif;points_forts;photos;chiffre_affaires;negociateur;prix_confidentiel
+TEST_0001;oui;Titre rédigé par l'agent (exemple);Descriptif rédigé par l'agent.;Point fort 1|Point fort 2;;;Prénom Négociateur;
+TEST_0002;oui;Titre rédigé par l'agent (exemple);Descriptif rédigé par l'agent.;Point fort 1|Point fort 2;;;Prénom Négociateur;
+TEST_0003;non;Titre rédigé par l'agent (exemple);Descriptif rédigé par l'agent.;Point fort 1|Point fort 2;;;;
+TEST_0004;oui;Titre rédigé par l'agent (exemple);Descriptif rédigé par l'agent.;Point fort 1|Point fort 2;;;;
+TEST_0005;oui;;;;;;;
+TEST_0006;oui;;;;;;;oui
+TEST_0007;oui;;;;;;;
+TEST_0008;oui;;;;;;;
+TEST_0009;oui;;;;;;;
+TEST_0010;oui;;;;;;;
+TEST_0011;oui;;;;;;;
+TEST_0012;oui;;;;;;;
+TEST_9999;oui;;;;;;;

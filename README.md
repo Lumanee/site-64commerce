@@ -4,6 +4,8 @@ Site statique (HTML, CSS, JavaScript), sans outil de compilation. Ouvrez `index.
 
 - `index.html` : toutes les pages (accueil, offres, fiche, vendre, agence, actualités, contact)
 - `logo-64commerce.png` : logo
+- `annonces.js` : les annonces affichées (démo ici ; généré depuis VisualQie en production)
+- `outils/` : script de conversion VisualQie vers le site, guide `PUBLIER.md`, exemples fictifs
 - `connexion-logiciel.md` : comment les annonces seront publiées depuis le logiciel
 
 Les annonces, l'équipe et les chiffres sont fictifs.
